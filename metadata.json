@@ -1,0 +1,6 @@
+{
+  "name": "Lesndoros",
+  "description": "Android Jetpack Compose project migrated from the abdellahdev3/lesndoros GitHub repository.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

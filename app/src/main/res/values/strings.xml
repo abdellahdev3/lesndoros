@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Lesndoros</string>
+    <string name="repo_source_label">abdellahdev3/lesndoros</string>
+    <string name="hero_title">Built with AI Studio</string>
+    <string name="hero_subtitle">The fastest path from prompt to production with Gemini.</string>
+    <string name="status_badge">Imported Starter</string>
+    <string name="repo_summary_heading">Imported Repository Summary</string>
+    <string name="repo_summary_body">The source repository contained only a README.md file with no existing screens, models, or backend services. This Jetpack Compose shell preserves the imported project identity and is ready for your Android features.</string>
+    <string name="readme_section_heading">Original README Content</string>
+    <string name="readme_line_heading">Heading: Built with AI Studio</string>
+    <string name="readme_line_tagline">Tagline: The fastest path from prompt to production with Gemini.</string>
+    <string name="readme_line_link">Reference: https://aistudio.google.com/apps</string>
+    <string name="cta_open_reference">Open AI Studio</string>
+    <string name="cta_copy_repo">Copy Repo Name</string>
+    <string name="snackbar_copied">Copied abdellahdev3/lesndoros</string>
+    <string name="icon_desc_emblem">Lesndoros emblem</string>
+    <string name="icon_desc_repo">GitHub repository</string>
+    <string name="icon_desc_doc">README document</string>
+    <string name="icon_desc_android">Android Compose runtime</string>
+</resources>
